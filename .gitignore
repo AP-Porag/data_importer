@@ -15,6 +15,9 @@ yarn-error.log*
 data/
 data/**
 
+uploads/
+uploads/**
+
 # =========================
 # OS / Editor
 # =========================
